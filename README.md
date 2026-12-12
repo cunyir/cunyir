@@ -17,9 +17,9 @@ building custom devices with ESP32.
 
 ### 🧰 Technologies & Tools
 
-[![My Skills](<img src="https://skillicons.dev/icons?i=py,js,html,arduino&theme=dark" />
+<img src="https://skillicons.dev/icons?i=py,js,html,arduino&theme=dark" />
 <img src="https://cdn.simpleicons.org/espressif/FF0000" width="48" />
-<img src="https://skillicons.dev/icons?i=windows,vscode,github,discord,raspberrypi&theme=dark" />)
+<img src="https://skillicons.dev/icons?i=windows,vscode,github,discord,raspberrypi&theme=dark" />
 
 ### 🚀 Currently Exploring
 
