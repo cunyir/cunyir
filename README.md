@@ -1,4 +1,4 @@
-![CUNYIR](signal.svg)
+![CUNYIR](signal.gif)
 
 ## Hey, I'm Cünyır 👋
 
